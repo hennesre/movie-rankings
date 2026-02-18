@@ -1,0 +1,14 @@
+{
+  "name": "movie-rankings",
+  "version": "1.0.0",
+  "description": "A simple app to stack rank movie preferences using binary search",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.5.0",
+    "express": "^4.21.0"
+  }
+}

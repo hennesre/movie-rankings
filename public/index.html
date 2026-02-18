@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Movie Rankings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Movie Rankings</h1>
+      <nav>
+        <button id="nav-rankings" class="nav-btn active">My Rankings</button>
+        <button id="nav-add" class="nav-btn">Add Movie</button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Rankings View -->
+      <section id="rankings-view" class="view active">
+        <div id="empty-state" class="empty-state hidden">
+          <p>No movies ranked yet!</p>
+          <p>Add your first movie to get started.</p>
+        </div>
+        <ol id="rankings-list" class="rankings-list"></ol>
+      </section>
+
+      <!-- Add Movie View -->
+      <section id="add-view" class="view hidden">
+        <div id="add-form-container">
+          <h2>Add a New Movie</h2>
+          <form id="add-movie-form">
+            <input
+              type="text"
+              id="movie-title"
+              placeholder="Enter movie title..."
+              autocomplete="off"
+              required
+            >
+            <button type="submit" class="btn-primary">Add Movie</button>
+          </form>
+        </div>
+
+        <!-- Comparison UI (hidden initially) -->
+        <div id="comparison-container" class="hidden">
+          <h2>Which movie do you prefer?</h2>
+          <p class="comparison-progress">Comparison <span id="comparison-count">1</span></p>
+          <div class="comparison-buttons">
+            <button id="choose-new" class="comparison-btn"></button>
+            <span class="vs">vs</span>
+            <button id="choose-existing" class="comparison-btn"></button>
+          </div>
+        </div>
+
+        <!-- Result message -->
+        <div id="result-container" class="hidden">
+          <div class="result-message">
+            <h2>Added!</h2>
+            <p><span id="result-title"></span> is now ranked <strong>#<span id="result-position"></span></strong></p>
+            <button id="add-another" class="btn-primary">Add Another Movie</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
